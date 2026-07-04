@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aliagui Home - Notre Histoire</title>
+    
+    <!-- ==========================================
+    POLICES GOOGLE FONTS
+    Playfair Display : pour les titres (élégant)
+    Inter : pour le corps du texte (lisible)
+    ========================================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- ==========================================
+    FEUILLE DE STYLE COMMUNE
+    Toutes les pages utilisent le même fichier style.css
+    ========================================== -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+    HEADER - Navigation principale
+    Ce header est identique sur toutes les pages
+    La classe "active" change selon la page
+    ========================================== -->
+    <header class="header" id="header">
+        <!-- Logo avec monogramme "AH" en cercle -->
+        <a href="index.html" class="logo">
+            <span class="monogramme">AH</span>
+            Aliagui <span>Home</span>
+        </a>
+
+        <!-- 
+        MENU HAMBURGER (mobile)
+        S'affiche uniquement sur les écrans < 768px
+        Le JavaScript gère l'ouverture/fermeture
+        -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- 
+        LIENS DE NAVIGATION
+        La classe "active" indique la page en cours
+        Le bouton WhatsApp est mis en avant car 80% des ventes se font en ligne
+        -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="notre-histoire.html" class="active">Notre Histoire</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="showroom.html">Showroom</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#" class="btn-whatsapp-nav">📲 Commander sur WhatsApp</a></li>
+        </ul>
+    </header>
+
+    <!-- ==========================================
+    HERO - Bannière d'introduction
+    Le badge est un petit élément décoratif
+    ========================================== -->
+    <section class="hero-histoire">
+        <span class="badge">✦ Notre héritage</span>
+        <h1>Un souvenir, une <em>marque</em></h1>
+        <p>Du pagne de maman à l'art de vivre contemporain, Aliagui Home raconte une histoire de confort, de mémoire et de raffinement.</p>
+        <div class="separateur"></div>
+    </section>
+
+    <!-- ==========================================
+    SECTION : NOTRE HISTOIRE 
+    Le texte vient directement des informations de la fondatrice
+    La citation est mise en avant pour donner une touche personnelle
+    ========================================== -->
+    <section class="section-histoire">
+        <div class="histoire-grid">
+            <!-- Colonne gauche : texte -->
+            <div class="histoire-texte">
+                <h2>L'histoire d'<span>Aliagui Home</span></h2>
+                <p>
+                    En 2018, <strong>Aliagui Aman Carole Maimouna</strong> fonde <em>Sublime Room</em> avec une envie profonde :
+                    allier la décoration intérieure à une touche identitaire forte. Enfant, elle se souvient du <strong>pagne de sa maman</strong>
+                    qu'elle utilisait pour se couvrir. Ce geste simple, chargé de douceur et de mémoire, devient le cœur de son projet.
+                </p>
+                <p>
+                    Aujourd'hui, <strong>Aliagui Home</strong> naît de cette même émotion : des <strong>draps de lit en pagne</strong>
+                    d'une qualité exceptionnelle, sans dégorgement ni peluche, pour offrir un confort absolu et un style africain
+                    réinventé.
+                </p>
+                <!-- Citation de la fondatrice - elle a dit ça lors de l'entretien -->
+                <div class="citation">
+                    « On n'achète pas seulement un drap : on s'offre un souvenir, un confort et un style africain. »
+                </div>
+                <p>
+                    Entre <strong>showroom apaisant</strong> à Riviera Anono et une présence digitale en pleine expansion,
+                    Aliagui Home incarne un <strong>art de vivre</strong> où chaque tissu raconte une histoire.
+                </p>
+            </div>
+            
+            <!-- Colonne droite : image placeholder
+            En attendant que la fondatrice nous envoie ses vraies photos du showroom
+            -->
+            <div class="histoire-image">
+                <div class="placeholder-content">
+                    <span class="icon">🛏️</span>
+                    <span>Notre univers :<br>confort, pagne et raffinement</span>
+                    <span style="font-size:0.7rem; opacity:0.6; font-family: 'Inter', sans-serif;">(Visuel showroom à venir)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    VALEURS - Les 3 piliers de la marque
+    Ces valeurs ont été définies avec la fondatrice
+    ========================================== -->
+    <section class="section-valeurs">
+        <div class="container">
+            <div class="titre-section">
+                <h3>Nos valeurs</h3>
+                <p>Ce qui guide chaque création Aliagui Home</p>
+            </div>
+            <div class="valeurs-grid">
+                <!-- Carte 1 : Amour -->
+                <div class="valeur-card">
+                    <span class="emoji">❤️</span>
+                    <h4>Amour</h4>
+                    <p>Des créations faites avec passion, héritées d'une mémoire familiale chaleureuse.</p>
+                </div>
+                <!-- Carte 2 : Héritage -->
+                <div class="valeur-card">
+                    <span class="emoji">🌿</span>
+                    <h4>Héritage</h4>
+                    <p>Valorisation de notre culture africaine à travers des motifs et des savoir-faire authentiques.</p>
+                </div>
+                <!-- Carte 3 : Confort -->
+                <div class="valeur-card">
+                    <span class="emoji">🛋️</span>
+                    <h4>Confort</h4>
+                    <p>Pour un intérieur chaleureux et harmonieux, où chaque nuit devient un moment de douceur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    ENGAGEMENTS - Ce qu'on promet à nos clients
+    Ces 4 engagements sont les arguments de vente principaux
+    ========================================== -->
+    <section class="section-engagements">
+        <div class="container">
+            <div class="titre-section">
+                <h3>Nos engagements</h3>
+                <p>La promesse Aliagui Home, au-delà du produit</p>
+            </div>
+            <div class="engagements-grid">
+                <div class="engagement-card">
+                    <span class="icon">🧵</span>
+                    <h4>Matières nobles</h4>
+                    <p>Des tissus 100% coton de hautes qualités sélectionnés avec exigence.</p>
+                </div>
+                <div class="engagement-card">
+                    <span class="icon">✨</span>
+                    <h4>Qualité exceptionnelle</h4>
+                    <p>Des finitions soignées pour des produits durables et résistants, sans dégorgement.</p>
+                </div>
+                <div class="engagement-card">
+                    <span class="icon">🎨</span>
+                    <h4>Design authentique</h4>
+                    <p>Des motifs africains uniques pour une décoration élégante et intemporelle.</p>
+                </div>
+                <div class="engagement-card">
+                    <span class="icon">🤝</span>
+                    <h4>Production éthique</h4>
+                    <p>Un savoir-faire local valorisé dans le respect des femmes et des communautés.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    CTA - Appel à l'action
+    Invite les visiteurs à commander sur WhatsApp
+    ========================================== -->
+    <section class="section-cta">
+        <h3>Un drap, une histoire</h3>
+        <p>Découvrez nos collections en showroom ou commandez directement sur WhatsApp.</p>
+        <a href="#" class="btn-cta">📲 Commander sur WhatsApp</a>
+    </section>
+
+    <!-- ==========================================
+    FOOTER - Informations pratiques
+    Contient : présentation, navigation, collections, contact
+    ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Colonne 1 : Présentation -->
+            <div>
+                <h4>Aliagui Home</h4>
+                <p>Draps de lit en pagne, service de table et décoration. Un art de vivre africain, entre confort et raffinement.</p>
+                <p style="margin-top:8px; font-size:0.8rem;">Riviera Anono - Abidjan</p>
+            </div>
+            
+            <!-- Colonne 2 : Navigation -->
+            <div>
+                <h4>Navigation</h4>
+                <a href="index.html">Accueil</a><br>
+                <a href="notre-histoire.html">Notre Histoire</a><br>
+                <a href="collections.html">Collections</a><br>
+                <a href="showroom.html">Showroom</a><br>
+                <a href="contact.html">Contact</a>
+            </div>
+            
+            <!-- Colonne 3 : Collections -->
+            <div>
+                <h4>Collections</h4>
+                <a href="collections.html#antique">Antique</a><br>
+                <a href="collections.html#bogolan">Bogolan</a><br>
+                <a href="collections.html#contemporain">Contemporain</a><br>
+                <a href="collections.html#lifestyle">Lifestyle</a>
+            </div>
+            
+            <!-- Colonne 4 : Contact et réseaux sociaux -->
+            <div>
+                <h4>Contact</h4>
+                <p>Tel : +225 00 00 00 00</p>
+                <p>Mail : contact@aliaguihome.com</p>
+                <p>jours et horaires : Lun - Sam : 9h - 19h</p>
+                <div style="display:flex; gap:12px; margin-top:8px;">
+                    <a href="#" style="font-size:1.2rem;">Instagram</a>
+                    <a href="#" style="font-size:1.2rem;">Facebook</a>
+                    <a href="#" style="font-size:1.2rem;">TikTok</a>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="copyright">
+            2026 Aliagui Home - Tous droits réservés
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+    SCRIPTS
+    main.js : commun à toutes les pages (menu, scroll, etc.)
+    ========================================== -->
+    <script src="js/main.js"></script>
+</body>
+</html>
